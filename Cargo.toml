@@ -1,0 +1,32 @@
+[package]
+name = "sigmaos-omarchy-mirror"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+authors = ["SigmaOS Contributors"]
+description = "SigmaOS component: sigmaos-omarchy-mirror"
+repository = "https://github.com/__GITHUB_ORG__/sigmaos-omarchy-mirror"
+license = "Apache-2.0"
+keywords = ["sigmaos", "os", "systems"]
+categories = ["os"]
+publish = false
+
+[lib]
+name = "sigmaos_omarchy_mirror"
+path = "src/lib.rs"
+crate-type = ["rlib"]
+
+[dependencies]
+thiserror = "1.0"
+log = "0.4"
+
+[dev-dependencies]
+pretty_assertions = "1.4"
+
+[features]
+default = []
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1

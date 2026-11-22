@@ -1,0 +1,16 @@
+[component]
+name = "omarchy-mirror"
+tier = 2
+stability = "beta"
+language = "rust"
+description = "omarchy-mirror port — pacman mirror selection"
+upstream = ["https://github.com/omacom/omarchy-mirror"]
+
+[contract]
+provides = ["mirror-model", "latency-probe", "mirrorlist-gen"]
+depends_on = ["omarchy"]
+
+[maturity]
+status = "Beta"
+test_evidence = "cargo test: omarchy-mirror tests pass"
+next_milestone = "Hardware and runtime integration"
