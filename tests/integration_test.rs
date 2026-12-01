@@ -1,6 +1,6 @@
-//! Integration tests for sigmaos-omarchy-mirror.
+//! Integration tests for sigmaos-mirror-sync.
 
-use sigmaos_omarchy_mirror::{Mirror, MirrorStatus, generate_mirrorlist, rank};
+use sigmaos_mirror_sync::{Mirror, MirrorStatus, generate_mirrorlist, rank};
 
 #[test]
 fn test_select_and_generate() {

@@ -1,6 +1,6 @@
-//! SigmaOS-omarchy-mirror component.
+//! SigmaOS-mirror-sync component.
 //!
-//! Rust implementation of `omacom/omarchy-mirror`: Omarchy's pacman
+//! Rust implementation of `omacom/omarchy-mirror`: SigmaOS's pacman
 //! mirror management — mirror entries, latency probing, ranking, and
 //! mirrorlist generation.
 

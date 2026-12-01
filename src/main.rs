@@ -1,6 +1,6 @@
-//! omarchy-mirror — pacman mirror manager CLI.
+//! mirror-sync — pacman mirror manager CLI.
 
-use sigmaos_omarchy_mirror::{Mirror, MirrorProtocol, MirrorStatus, generate_mirrorlist, rank};
+use sigmaos_mirror_sync::{Mirror, MirrorProtocol, MirrorStatus, generate_mirrorlist, rank};
 
 fn main() {
     let mut ms = vec![

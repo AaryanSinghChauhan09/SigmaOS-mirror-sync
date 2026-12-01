@@ -1,18 +1,18 @@
 [package]
-name = "sigmaos-omarchy-mirror"
+name = "sigmaos-mirror-sync"
 version = "0.1.0"
 edition = "2021"
 rust-version = "1.75"
 authors = ["SigmaOS Contributors"]
-description = "SigmaOS component: sigmaos-omarchy-mirror"
-repository = "https://github.com/__GITHUB_ORG__/sigmaos-omarchy-mirror"
+description = "SigmaOS component: sigmaos-mirror-sync"
+repository = "https://github.com/__GITHUB_ORG__/sigmaos-mirror-sync"
 license = "Apache-2.0"
 keywords = ["sigmaos", "os", "systems"]
 categories = ["os"]
 publish = false
 
 [lib]
-name = "sigmaos_omarchy_mirror"
+name = "sigmaos_mirror_sync"
 path = "src/lib.rs"
 crate-type = ["rlib"]
 
