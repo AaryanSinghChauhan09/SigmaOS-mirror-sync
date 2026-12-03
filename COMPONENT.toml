@@ -4,7 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "mirror-sync port — pacman mirror selection"
-upstream = ["https://github.com/omacom/omarchy-mirror"]
+upstream = ["https://github.com/AaryanSinghChauhan09/sigmaos-mirror"]
 
 [contract]
 provides = ["mirror-model", "latency-probe", "mirrorlist-gen"]
