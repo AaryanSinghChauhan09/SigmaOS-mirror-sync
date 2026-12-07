@@ -58,7 +58,10 @@ impl Mirror {
 
 /// Rank mirrors by latency (up mirrors first, then by ms).
 pub fn rank(mirrors: &[Mirror]) -> Vec<&Mirror> {
-    let mut ranked: Vec<&Mirror> = mirrors.iter().filter(|m| m.status != MirrorStatus::Down).collect();
+    let mut ranked: Vec<&Mirror> = mirrors
+        .iter()
+        .filter(|m| m.status != MirrorStatus::Down)
+        .collect();
     ranked.sort_by(|a, b| {
         let la = a.latency_ms.unwrap_or(u32::MAX);
         let lb = b.latency_ms.unwrap_or(u32::MAX);
@@ -74,13 +77,24 @@ pub fn generate_mirrorlist(mirrors: &[&Mirror], repos: &[&str], max_per_repo: us
         out.push_str(&format!("## {}\n", repo));
         let mut count = 0;
         for m in mirrors {
-            if count >= max_per_repo { break; }
-            if m.status == MirrorStatus::Down { continue; }
+            if count >= max_per_repo {
+                break;
+            }
+            if m.status == MirrorStatus::Down {
+                continue;
+            }
             let scheme = match m.protocol {
                 MirrorProtocol::Https => "https",
                 MirrorProtocol::Http => "http",
             };
-            out.push_str(&format!("Server = {}://{}/{}\n", scheme, m.url.trim_start_matches("https://").trim_start_matches("http://"), repo));
+            out.push_str(&format!(
+                "Server = {}://{}/{}\n",
+                scheme,
+                m.url
+                    .trim_start_matches("https://")
+                    .trim_start_matches("http://"),
+                repo
+            ));
             count += 1;
         }
     }
@@ -107,10 +121,34 @@ mod tests {
 
     fn mirrors() -> Vec<Mirror> {
         vec![
-            Mirror { url: "mirror.us".into(), country: "US".into(), protocol: MirrorProtocol::Https, latency_ms: Some(30), status: MirrorStatus::Up },
-            Mirror { url: "mirror.de".into(), country: "DE".into(), protocol: MirrorProtocol::Https, latency_ms: Some(80), status: MirrorStatus::Up },
-            Mirror { url: "mirror.cn".into(), country: "CN".into(), protocol: MirrorProtocol::Https, latency_ms: Some(200), status: MirrorStatus::Down },
-            Mirror { url: "mirror.jp".into(), country: "JP".into(), protocol: MirrorProtocol::Https, latency_ms: None, status: MirrorStatus::Unknown },
+            Mirror {
+                url: "mirror.us".into(),
+                country: "US".into(),
+                protocol: MirrorProtocol::Https,
+                latency_ms: Some(30),
+                status: MirrorStatus::Up,
+            },
+            Mirror {
+                url: "mirror.de".into(),
+                country: "DE".into(),
+                protocol: MirrorProtocol::Https,
+                latency_ms: Some(80),
+                status: MirrorStatus::Up,
+            },
+            Mirror {
+                url: "mirror.cn".into(),
+                country: "CN".into(),
+                protocol: MirrorProtocol::Https,
+                latency_ms: Some(200),
+                status: MirrorStatus::Down,
+            },
+            Mirror {
+                url: "mirror.jp".into(),
+                country: "JP".into(),
+                protocol: MirrorProtocol::Https,
+                latency_ms: None,
+                status: MirrorStatus::Unknown,
+            },
         ]
     }
 
