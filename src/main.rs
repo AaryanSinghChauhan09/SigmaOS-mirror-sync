@@ -12,11 +12,17 @@ use std::io::Read;
 use std::net::{TcpStream, ToSocketAddrs};
 use std::time::{Duration, Instant};
 
+const USAGE: &str =
+    "usage: sigmaos-mirror-sync [--probe] [--repos core,extra,community,multilib] <mirror-file|->";
+
 fn usage() -> ! {
-    eprintln!(
-        "usage: sigmaos-mirror-sync [--probe] [--repos core,extra,community,multilib] <mirror-file|->"
-    );
+    eprintln!("{USAGE}");
     std::process::exit(2);
+}
+
+fn help() -> ! {
+    println!("{USAGE}");
+    std::process::exit(0);
 }
 
 /// Extract `host` from a mirror URL for probing.
@@ -70,7 +76,7 @@ fn main() {
                 let Some(v) = args.get(i) else { usage() };
                 repos = v.split(',').map(|s| s.trim().to_string()).collect();
             }
-            "-h" | "--help" => usage(),
+            "-h" | "--help" => help(),
             other if file.is_none() => file = Some(other.to_string()),
             _ => usage(),
         }
