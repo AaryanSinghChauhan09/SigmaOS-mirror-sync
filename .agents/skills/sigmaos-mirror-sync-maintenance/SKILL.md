@@ -1,6 +1,6 @@
 ---
 name: sigmaos-mirror-sync-maintenance
-description: Maintain SigmaOS-mirror-sync (system): mirror-sync port — pacman mirror selection
+description: "Maintain SigmaOS-mirror-sync (system): mirror-sync port — pacman mirror selection"
 ---
 
 # SigmaOS-mirror-sync Maintenance & Parity Skill
