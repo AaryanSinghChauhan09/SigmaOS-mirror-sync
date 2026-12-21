@@ -19,18 +19,18 @@ Use this skill whenever modifying `SigmaOS-mirror-sync` code, tests, manifests, 
 | **Category** | Utilities |
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
-| **Tier** | Not recorded |
+| **Tier** | Tier 2 |
 | **Provides** | "mirror-model", "latency-probe", "mirrorlist-gen" |
 | **Depends on** | "sigmaos-userland" |
 
 ## 2. Current Status
 
-- **Working State:** Not recorded
-- **Maturity:** Not recorded
-- **Test Evidence:** Not recorded
-- **Next Milestone:** Not recorded
-- **CI Workflows:** Not recorded
-- **Git State:** Not recorded
+- **Working State:** Implemented — see STATUS.md
+- **Maturity:** Beta
+- **Test Evidence:** cargo test: mirror-sync tests pass
+- **Next Milestone:** Hardware and runtime integration
+- **CI Workflows:** component-ci.yml
+- **Git State:** `main` @ 04cb2b8; uncommitted changes present
 
 ## 3. Rules & Guidelines
 
