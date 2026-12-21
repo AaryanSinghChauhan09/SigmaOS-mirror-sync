@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-mirror-sync
 - **Description:** mirror-sync port — pacman mirror selection
-- **Implementation:** Rust crate — 2 source file(s), ~311 LOC
+- **Implementation:** Rust — 3 source file(s), ~325 LOC + 1 shell script(s), ~76 LOC
 - **Language:** rust · **Maturity:** Beta
 - **Tests:** `tests/` present · **CI workflows:** 2
 - **Last commit:** docs: fix AGENTS.md title component name (2026-12-20)
