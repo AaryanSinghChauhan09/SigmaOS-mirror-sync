@@ -1,27 +1,43 @@
 # SigmaOS-mirror-sync
 
-SigmaOS component.
+> mirror-sync — pacman mirror selection
 
-## Features
+Measures mirror latency and generates `mirrorlist` files for the SigmaOS
+pacman repositories, keeping package downloads on the fastest reachable
+mirror.
 
-- Component functionality
+## Details
+
+- **Kind:** binary + library (`sigmaos-mirror-sync`)
+- **Language:** Rust
+- **Maturity:** Beta — `cargo test` green
+- **Depends on:** `SigmaOS-userland`
+- **License:** GPL-3.0-or-later
 
 ## Build & Test
 
 ```sh
-cargo build
+cargo build --release
 cargo test
 cargo clippy -- -D warnings
 cargo fmt --check
 ```
 
-## License
+## Usage
 
-GPL-3.0-or-later
+```sh
+sigmaos-mirror-sync --probe [--repos core,extra,...]
+sigmaos-mirror-sync --help
+```
+
+Provides the `mirror-model`, `latency-probe`, and `mirrorlist-gen`
+contracts declared in `COMPONENT.toml`.
+
+## What's next
+
+Hardware and runtime integration — see `COMPONENT.toml`.
 
 ## See Also
 
-- [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector & registry
-- [SigmaOS-meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) — fleet status & agent guide
-- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — bootable images + installers
-- [SigmaOS-userland](https://github.com/AaryanSinghChauhan09/SigmaOS-userland) — declared dependency
+- [SigmaOS-pacman](https://github.com/AaryanSinghChauhan09/SigmaOS-pacman)
+- [SigmaOS-pkgs-arch](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs-arch)
