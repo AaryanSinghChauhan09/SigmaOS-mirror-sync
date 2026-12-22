@@ -21,7 +21,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** mirror-model, latency-probe, mirrorlist-gen
-- **Depends on:** sigmaos-userland
+- **Depends on:** SigmaOS-userland
 
 ## What's next
 
