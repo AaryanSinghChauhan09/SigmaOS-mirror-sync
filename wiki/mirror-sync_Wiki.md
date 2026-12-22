@@ -6,7 +6,7 @@ mirror-sync port — pacman mirror selection
 
 SigmaOS-mirror-sync is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** beta
 
-**Provides:** `mirror-model` `latency-probe` `mirrorlist-gen`
+**Provides:** `mirror-model`, `latency-probe`, `mirrorlist-gen`
 
 **Depends on:** `sigmaos-userland`
 
