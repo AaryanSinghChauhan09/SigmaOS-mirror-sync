@@ -8,8 +8,7 @@ upstream = ["https://github.com/AaryanSinghChauhan09/sigmaos-mirror"]
 
 [contract]
 provides = ["mirror-model", "latency-probe", "mirrorlist-gen"]
-depends_on = ["sigmaos-userland"]
-
+depends_on = ["SigmaOS-userland"]
 [maturity]
 status = "Beta"
 test_evidence = "cargo test: mirror-sync tests pass"
