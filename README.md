@@ -40,4 +40,4 @@ Hardware and runtime integration — see `COMPONENT.toml`.
 ## See Also
 
 - [SigmaOS-pacman](https://github.com/AaryanSinghChauhan09/SigmaOS-pacman)
-- [SigmaOS-pkgs-arch](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs-arch)
+- [SigmaOS-pkgs](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs)
