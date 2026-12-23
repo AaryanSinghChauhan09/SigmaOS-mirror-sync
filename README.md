@@ -41,3 +41,7 @@ Hardware and runtime integration — see `COMPONENT.toml`.
 
 - [SigmaOS-pacman](https://github.com/AaryanSinghChauhan09/SigmaOS-pacman)
 - [SigmaOS-pkgs](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs)
+
+## Depends on
+
+- [SigmaOS-userland](https://github.com/AaryanSinghChauhan09/SigmaOS-userland) — SigmaOS userland — the user-space layer of the sovereign, auditable Arch-based distribution
