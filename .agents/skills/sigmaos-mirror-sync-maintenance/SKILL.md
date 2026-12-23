@@ -21,7 +21,7 @@ Use this skill whenever modifying `SigmaOS-mirror-sync` code, tests, manifests, 
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
 | **Provides** | "mirror-model", "latency-probe", "mirrorlist-gen" |
-| **Depends on** | "sigmaos-userland" |
+| **Depends on** | "SigmaOS-userland" |
 
 ## 2. Current Status
 
