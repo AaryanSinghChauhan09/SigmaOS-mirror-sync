@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust — 3 source file(s), ~325 LOC + 1 shell script(s), ~76 LOC
 - **Language:** rust · **Maturity:** Beta
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** fix: normalize depends_on entries to fleet repo names (2026-12-22)
+- **Last commit:** fix: correct Cargo.toml repository URL to match origin (2026-12-22)
 - **Working tree:** clean
 
 ## Connection status
