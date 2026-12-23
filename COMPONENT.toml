@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "mirror-sync port — pacman mirror selection"
+license = "GPL-3.0-or-later"
 upstream = ["https://github.com/AaryanSinghChauhan09/sigmaos-mirror"]
 
 [contract]
