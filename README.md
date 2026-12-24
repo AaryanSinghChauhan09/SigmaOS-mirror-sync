@@ -44,4 +44,4 @@ Hardware and runtime integration — see `COMPONENT.toml`.
 
 ## Depends on
 
-- [SigmaOS-userland](https://github.com/AaryanSinghChauhan09/SigmaOS-userland) — SigmaOS userland — the user-space layer of the sovereign, auditable Arch-based distribution
+- [SigmaOS-userland](https://github.com/AaryanSinghChauhan09/SigmaOS-userland) — Userland — the user-space layer of the sovereign, auditable Arch-based distribution
